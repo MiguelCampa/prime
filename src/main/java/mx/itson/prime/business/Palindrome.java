@@ -11,6 +11,24 @@ package mx.itson.prime.business;
 public class Palindrome {
     
     public static boolean isPalindrome(String value){
-        return true;
-    }
-}
+ 
+        value = value.replaceAll("\\s", "").toLowerCase(); 
+        
+        char[] letras = value.toCharArray();
+        
+        
+        int counter = letras.length;
+        for (char letra : letras){
+         
+            if (letra != letras[counter - 1]){
+                return false;
+            }
+            counter--;
+            if (counter < 0){
+                return true;
+            }
+        }
+        
+
+
+
