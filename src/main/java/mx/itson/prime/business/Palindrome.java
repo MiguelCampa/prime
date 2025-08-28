@@ -28,7 +28,7 @@ public class Palindrome {
                 return true;
             }
         }
-        
-
-
+        return true;
+    }
+}
 
